@@ -1,0 +1,10 @@
+{
+  "gaming_dpi": 1600,
+  "work_dpi": 1000,
+  "dpi_steps": [800, 1000, 1600, 2400, 3200],
+  "work_smartshift_threshold": 32,
+  "auto_switch_fn_keys": true,
+  "haptic_enabled": true,
+  "haptic_level": 60,
+  "low_battery_alert": true
+}

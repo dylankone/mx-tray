@@ -36,3 +36,6 @@ Zero-bloat native Windows tray app (~0% idle CPU, no external dependencies, no l
 ```powershell
 powershell -NoProfile -ExecutionPolicy Bypass -File .\build.ps1
 ```
+
+## Linux / Ubuntu Port
+See [`linux/README.md`](linux/README.md) for the zero-dependency Python `/dev/hidraw*` + GNOME AppIndicator tray & CLI port.
